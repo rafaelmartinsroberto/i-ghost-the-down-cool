@@ -1,0 +1,10 @@
+body {
+    background-color: blueviolet;
+    color:rgb(9, 44, 74);
+    text-align: center;
+}
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
